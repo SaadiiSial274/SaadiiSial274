@@ -27,4 +27,3 @@ I am a software engineering student and founder building **Y&S International**, 
 
 ### Connect
 - **Studio:** Y&S International *(Organization on GitHub)*
--
