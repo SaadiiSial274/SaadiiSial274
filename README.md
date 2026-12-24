@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Muhammad Saad Yaqoob 👋
 
-<!--
-**SaadiiSial274/SaadiiSial274** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO @ Y&S International** • **BS Software Engineering Undergrad (3rd Semester)**
 
-Here are some ideas to get you started:
+I am a software engineering student and founder building **Y&S International**, a game development studio focused on AAA video games, gameplay systems, and interactive experiences. My foundation is in **Java** and **JavaScript**, and I am currently transitioning deeper into **C#**, **Unity**, and **Unreal Engine 5**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm Working On
+- 🎮 **Leading Y&S International:** Setting up our engineering workflows, studio direction, and AAA game development pipeline.
+- 🚀 **Engine & Stack Transition:** Moving from core Java development into real-time game engineering with **Unity (C#)** and **Unreal Engine 5**.
+- 📚 **Academic Focus:** Currently in my 3rd semester of Software Engineering, sharpening fundamentals in OOP, data structures, and clean architecture.
+
+---
+
+### Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **Core Languages** | Java, JavaScript |
+| **Transitioning To** | C# |
+| **Currently Exploring** | TypeScript (basics) |
+| **Game Engines** | Unity, Unreal Engine 5 |
+| **IDEs & Workflow** | IntelliJ IDEA, Git, GitHub |
+
+---
+
+### Connect
+- **Studio:** Y&S International *(Organization on GitHub)*
+-
